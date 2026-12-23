@@ -7,7 +7,7 @@
   </picture></a>
 </p>
 
-<p align="center">Hi, I’m Sidharth, a developer and security researcher from Kerala, India.<br>This is where I ship my apps.</p>
+<p align="center">Hi, I’m Sidharth, a developer and security researcher from Kerala, India.<br>This is the shipping account of <a href="https://github.com/zidhuxdev">@zidhuxdev</a>, where I release my apps.</p>
 
 <p><a href="https://zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/website-small.svg"><img src="assets/social/website.svg" width="24.9%" alt="Website"></picture></a><a href="https://instagram.com/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/instagram-small.svg"><img src="assets/social/instagram.svg" width="24.9%" alt="Instagram"></picture></a><a href="https://t.me/zidhuxd"><picture><source media="(max-width: 600px)" srcset="assets/social/telegram-small.svg"><img src="assets/social/telegram.svg" width="24.9%" alt="Telegram"></picture></a><a href="mailto:security@zidhuxd.com"><picture><source media="(max-width: 600px)" srcset="assets/social/email-small.svg"><img src="assets/social/email.svg" width="24.9%" alt="Email"></picture></a></p>
 
