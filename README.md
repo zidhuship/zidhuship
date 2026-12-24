@@ -19,7 +19,7 @@ A native game launcher for Apple Silicon Macs, with 1080p presets, 60 Hz frame g
 
 **[Download for Mac](https://github.com/zidhuship/silvex/releases/latest)** · [Read more](https://github.com/zidhuship/silvex)
 
-<a href="https://github.com/zidhuship/silvex"><img src="assets/silvex.png" width="100%" alt="Silvex with GTA VI selected and the Smooth 1080 preset"></a>
+<a href="https://github.com/zidhuship/silvex"><img src="assets/silvex.png" width="100%" alt="The Silvex Play page with a game selected"></a>
 
 <br>
 
